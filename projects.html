@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Cole Lacey</title>
+  <meta name="description" content="Games and projects by Cole Lacey.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;1,400&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="3"/><path d="M9 10l6 6-6 6M17 10l6 6-6 6"/></svg><span>Cole Lacey</span></a>
+      <nav class="site-nav" aria-label="Main menu">
+        <ul>
+        <li><a href="index.html">About Me</a></li>
+        <li><a href="instructions.html">Instructions</a></li>
+        <li><a href="resume.html">Resume &amp; Cover Letter</a></li>
+        <li><a href="proposal.html">Proposal</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <svg class="hero-art" viewBox="0 0 600 400" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <g stroke-width="1.5" opacity="0.55">
+    <path d="M0 330 L600 90"/><path d="M0 370 L600 130"/><path d="M60 400 L600 184"/>
+  </g>
+  <path id="track" d="M95 300 C55 300 45 245 85 225 L250 145 C290 125 300 85 345 75 L480 52 C540 42 575 92 545 132 L470 222 C450 247 470 270 500 280 C548 296 542 352 488 352 L135 352 C105 352 95 330 95 300 Z" stroke-width="26" opacity="0.35"/>
+  <path d="M95 300 C55 300 45 245 85 225 L250 145 C290 125 300 85 345 75 L480 52 C540 42 575 92 545 132 L470 222 C450 247 470 270 500 280 C548 296 542 352 488 352 L135 352 C105 352 95 330 95 300 Z" stroke-width="2.5" stroke-dasharray="10 10"/>
+  <g stroke-width="2.5"><path d="M300 338 V366"/><path d="M312 338 V366"/></g>
+  <g stroke-width="2"><circle cx="85" cy="225" r="6"/><circle cx="545" cy="132" r="6"/><circle cx="488" cy="352" r="6"/></g>
+</svg>
+    <div class="hero-inner">
+      <p class="eyebrow">Game Development</p>
+      <h1>Projects</h1>
+      <p class="hero-lead">Games I design, program, draw, and score.</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <article class="panel reading project" aria-labelledby="ff-heading">
+      <h2 id="ff-heading">Fools Fate</h2>
+      <p class="meta">Two-player online card game &middot; Godot / GDScript &middot; In development since May 2026</p>
+      <p><em>Fools Fate</em> is a two-player online multiplayer card game that I'm building on my own under Fools Fate LLC. I designed the game, programmed its online multiplayer in Godot, drew its pixel art and sprites in Aseprite, and produced its music and audio in FL Studio.</p>
+      <p>Building every part of the game myself means I decide how each card and each turn should read to the player, which has taught me as much about design and clarity as about code.</p>
+      <!-- PLAYABLE BUILD: when Fools Fate has a web export on itch.io, you can embed it here.
+           On the itch.io project page: Edit > Distribute > Embed game, and paste the
+           <iframe> it gives you in place of this comment, adding class="embed-frame". -->
+      <div class="button-row">
+        <a class="button" href="https://dizdizaster.itch.io"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg> View on itch.io</a>
+      </div>
+    </article>
+
+    <article class="panel reading project" aria-labelledby="hp-heading">
+      <h2 id="hp-heading">Hotel Pluto</h2>
+      <p class="meta">Co-op multiplayer horror extraction game &middot; Godot / GDScript &middot; In development since October 2026</p>
+      <p><em>Hotel Pluto</em> is a co-op horror extraction game I'm co-developing with a teammate. I build its 3D models and assets in Blender and Blockbench, texture them in Aseprite, and compose its music and audio in FL Studio.</p>
+      <p>Composing for <em>Hotel Pluto</em> is also where my research question came from: does adaptive music actually make a co-op horror game scarier? I turned that question into a full <a href="proposal.html">research proposal</a>.</p>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Cole Lacey &middot; Orlando, FL</p>
+      <ul class="footer-links">
+        <li><a href="mailto:colelacey2004@gmail.com">colelacey2004@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/cole-lacey-3051ba292">LinkedIn</a></li>
+        <li><a href="https://dizdizaster.itch.io">itch.io</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

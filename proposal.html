@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Proposal | Cole Lacey</title>
+  <meta name="description" content="Fear on Cue: a research proposal by Cole Lacey on adaptive music in cooperative horror games.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;1,400&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="3"/><path d="M9 10l6 6-6 6M17 10l6 6-6 6"/></svg><span>Cole Lacey</span></a>
+      <nav class="site-nav" aria-label="Main menu">
+        <ul>
+        <li><a href="index.html">About Me</a></li>
+        <li><a href="instructions.html">Instructions</a></li>
+        <li><a href="resume.html">Resume &amp; Cover Letter</a></li>
+        <li><a href="proposal.html" aria-current="page">Proposal</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <svg class="hero-art" viewBox="0 0 600 400" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <g stroke-width="1.5" opacity="0.55">
+    <path d="M0 330 L600 90"/><path d="M0 370 L600 130"/><path d="M60 400 L600 184"/>
+  </g>
+  <path id="track" d="M95 300 C55 300 45 245 85 225 L250 145 C290 125 300 85 345 75 L480 52 C540 42 575 92 545 132 L470 222 C450 247 470 270 500 280 C548 296 542 352 488 352 L135 352 C105 352 95 330 95 300 Z" stroke-width="26" opacity="0.35"/>
+  <path d="M95 300 C55 300 45 245 85 225 L250 145 C290 125 300 85 345 75 L480 52 C540 42 575 92 545 132 L470 222 C450 247 470 270 500 280 C548 296 542 352 488 352 L135 352 C105 352 95 330 95 300 Z" stroke-width="2.5" stroke-dasharray="10 10"/>
+  <g stroke-width="2.5"><path d="M300 338 V366"/><path d="M312 338 V366"/></g>
+  <g stroke-width="2"><circle cx="85" cy="225" r="6"/><circle cx="545" cy="132" r="6"/><circle cx="488" cy="352" r="6"/></g>
+</svg>
+    <div class="hero-inner">
+      <p class="eyebrow">Project 4 &middot; Research Proposal</p>
+      <h1>Fear on Cue</h1>
+      <p class="hero-lead">Measuring how adaptive music shapes player tension and teamwork in a cooperative horror game.</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <article class="panel reading">
+      <aside class="context" aria-labelledby="context-heading">
+        <h2 id="context-heading">About This Assignment</h2>
+        <p>For this assignment, I wrote a proposal for an undergraduate research project, complete with a faculty mentor, methods, timeline, and budget. My question came straight out of my own game development: does adaptive music make a co-op horror game scarier, and does it change how partners play together? The study would use a test level built from <em>Hotel Pluto</em>'s assets and measure players' heart rates, survey responses, and in-game movement.</p>
+      </aside>
+
+      <header class="doc-header">
+        <h2>Fear on Cue: Measuring How Adaptive Music Shapes Player Tension and Teamwork in a Cooperative Horror Game</h2>
+        <ul class="doc-meta">
+          <li><strong>Author:</strong> Cole Lacey</li>
+          <li><strong>Faculty Mentor:</strong> Dr. Joseph J. LaViola Jr., Charles N. Millican Professor, Department of Computer Science, University of Central Florida</li>
+          <li><strong>Review Category:</strong> Science, Technology, Engineering, and Mathematics (STEM)</li>
+        </ul>
+      </header>
+
+      <nav class="toc" aria-labelledby="toc-heading">
+        <h2 id="toc-heading">Contents</h2>
+        <ol>
+          <li><a href="#objective">Project Objective</a></li>
+          <li><a href="#background">Background and Significance</a></li>
+          <li><a href="#methods">Research Methods</a></li>
+          <li><a href="#outcome">Expected Outcome</a></li>
+          <li><a href="#literature">Literature Review</a></li>
+          <li><a href="#preliminary">Preliminary Work</a></li>
+          <li><a href="#irb">IRB Statement</a></li>
+          <li><a href="#budget">Budget</a></li>
+        </ol>
+      </nav>
+
+      <section id="objective" aria-labelledby="objective-h">
+        <h2 id="objective-h">Project Objective</h2>
+        <p>Horror games rely heavily on sound to frighten players, and many now use adaptive music: a soundtrack that changes in real time based on what is happening in the game. This project asks two questions. First, does adaptive music make players feel more tense than a traditional looping soundtrack in a cooperative (two-player) horror game? Second, does adaptive music change how partners behave, such as how closely they stay together?</p>
+        <p>To answer these questions, I will build a short test level in the Godot game engine using assets from <em>Hotel Pluto</em>, a co-op horror game I am co-developing, and compare two versions that differ only in their music. Pairs of UCF students will play both versions while I record questionnaire responses, heart rate, and in-game movement data. The goal is to give designers evidence about whether adaptive music is worth the extra development effort in co-op games.</p>
+      </section>
+
+      <section id="background" aria-labelledby="background-h">
+        <h2 id="background-h">Background and Significance</h2>
+        <p>Many people play video games specifically to be scared. In a survey of 269 college students, Lynch and Martins (2015) found that more than half had been frightened by a video game, and participants most often named interactivity, such as feeling hunted or helpless, as the cause. Sound is one of a designer's strongest tools for creating that feeling: Nacke et al. (2010) found that turning game sound on or off significantly changed every dimension of players' self-reported experience, including tension and immersion.</p>
+        <p>Collins (2008) distinguishes linear audio, which plays the same way every time, from adaptive audio, which reacts to the state of the game, such as an approaching enemy. Adaptive music is common, but its effect on players is rarely measured. In their survey of adaptive and generative music systems, Plut and Pasquier (2020) catalog many technical approaches while identifying evaluation as an open challenge.</p>
+        <p>Also, most studies of sound and emotion use single-player games. Co-op horror games such as <em>Lethal Company</em> and <em>Phasmophobia</em> have become popular, yet a partner may change fear by offering reassurance or by making a shared scare stronger. I have not found a study that tests whether adaptive music still raises tension when fear is shared.</p>
+        <p>Two frameworks will guide this project. The first is Collins's (2008) model of adaptive audio, which I will use to design a music system whose layers respond to a single "tension" value calculated from game events. Because Lin (2017) found that players feared believable events in a horror game more than the setting itself, that value will follow the monster's behavior rather than the player's location.</p>
+        <p>The second is mixed-methods game user research, which combines what players say with what their bodies and actions show. Kivikangas et al. (2011) explain that physiological signals such as heart rate offer a continuous, objective measure of arousal (the body's level of alertness), while questionnaires capture how players interpret that arousal. Lemmens et al. (2022) used this combination to measure physical fear responses to horror games. I will pair heart-rate data with the Game Experience Questionnaire (GEQ), a widely used player survey whose strengths and limits Law et al. (2018) reviewed, and I will report exactly which items I use.</p>
+        <p>Independent developers often cannot afford complex audio tools, so evidence about adaptive music, plus a free Godot tool for building it, can guide their design decisions.</p>
+      </section>
+
+      <section id="methods" aria-labelledby="methods-h">
+        <h2 id="methods-h">Research Methods</h2>
+
+        <h3>Step 1: Build the test level (Weeks 1&ndash;4)</h3>
+        <p>I will create a standalone, ten-minute level using <em>Hotel Pluto</em>'s 3D assets in which two players must find five keys on one hotel floor while avoiding a monster. I will compose four musical layers ("stems") in FL Studio: a low drone, a heartbeat-like pulse, strings, and percussion.</p>
+        <p>In the adaptive version, a script calculates a tension score from 0 to 1 based on the monster's distance and whether it can see a player, then fades layers in as tension rises (Figure 1). In the static version, the same stems play as one constant loop at a matched average volume, so the only difference between versions is whether the music adapts. The game will also log telemetry (each player's position, partner distance, and monster encounters) twice per second.</p>
+
+        <figure class="wide">
+          <img src="images/figure1-adaptive-music.png" width="1780" height="700" loading="lazy"
+               alt="Diagram: two game events, monster distance to the nearest player and whether the monster can see a player, feed a script that computes a tension score from 0 to 1, updated every frame. As the score rises, four music layers fade in: the low drone is always on, the heartbeat pulse joins around 0.25, strings around 0.5, and percussion around 0.75. In the static version, all four stems play together as one constant loop at a matched average volume.">
+          <figcaption><strong>Figure 1.</strong> How the adaptive version turns game events into a tension score that fades four music layers in and out.</figcaption>
+        </figure>
+
+        <h3>Step 2: Obtain approval and pilot test (Week 5)</h3>
+        <p>With IRB approval in place, two pilot pairs will help me find bugs and confirm that each session fits within 45 minutes.</p>
+
+        <h3>Step 3: Collect data (Weeks 6&ndash;8)</h3>
+        <p>I will recruit 40 UCF students aged 18 or older (20 pairs) through flyers and student game-development groups. Each pair plays in my mentor's lab on two networked PCs with headphones.</p>
+        <p>A 45-minute session runs as follows: consent and fitting chest-strap heart-rate monitors (5 minutes), a seated resting baseline (3 minutes), round one (10 minutes), a questionnaire (3 minutes), round two with the other music version (10 minutes), a second questionnaire, and a short interview. Half of the pairs hear the adaptive version first, which prevents order effects (for example, players being less scared the second time) from biasing results.</p>
+        <p>Each questionnaire contains the GEQ's six immersion items and three tension items. The interview asks, "Which round felt scarier, and why?" and "Did the music change how you and your partner moved or talked?"</p>
+
+        <h3>Step 4: Analyze results (Weeks 9&ndash;12)</h3>
+        <p>Using Python, I will compare the two versions with paired statistical tests on GEQ scores, heart rate relative to a resting baseline, and average partner distance. Coding interview answers for recurring themes will help explain the numbers.</p>
+
+        <h3>Step 5: Share findings (Weeks 9&ndash;15)</h3>
+        <p>I will present a poster, write a short paper, and publish the project's tools (see Expected Outcome). Table 1 summarizes the timeline for Spring 2027.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 1. Project timeline for Spring 2027 (dates from the UCF Academic Calendar)</caption>
+            <thead><tr><th scope="col">Dates</th><th scope="col">Tasks</th></tr></thead>
+            <tbody>
+              <tr><td>December 2026 (before semester)</td><td>Finalize design with mentor; complete CITI training; submit IRB application</td></tr>
+              <tr><td>Weeks 1&ndash;4 (Jan. 11&ndash;Feb. 5)</td><td>Build test level, adaptive music system, and telemetry logging; compose stems; apply to Student Scholar Symposium (due Jan. 27)</td></tr>
+              <tr><td>Week 5 (Feb. 8&ndash;12)</td><td>Pilot test with two pairs; fix bugs</td></tr>
+              <tr><td>Weeks 6&ndash;8 (Feb. 15&ndash;Mar. 5)</td><td>Run sessions with 20 pairs (about 7 pairs per week)</td></tr>
+              <tr><td>Week 9 (Mar. 8&ndash;12)</td><td>Preliminary analysis; design poster (due Mar. 22)</td></tr>
+              <tr><td>Spring Break (Mar. 15&ndash;21)</td><td>No scheduled work</td></tr>
+              <tr><td>Weeks 10&ndash;12 (Mar. 22&ndash;Apr. 9)</td><td>Present poster at Student Research Week; complete full analysis and interview coding</td></tr>
+              <tr><td>Weeks 13&ndash;15 (Apr. 12&ndash;Apr. 26)</td><td>Write short paper; release Godot add-on and itch.io demo</td></tr>
+              <tr><td>Finals (Apr. 28&ndash;May 4)</td><td>Submit final report to mentor and Office of Undergraduate Research</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="outcome" aria-labelledby="outcome-h">
+        <h2 id="outcome-h">Expected Outcome</h2>
+        <p>This project will produce four deliverables. First, I will present a research poster at the 2027 Student Scholar Symposium during UCF Student Research Week in late March, the university's showcase for student research. Second, I will write a short paper describing the study and submit it to the work-in-progress track of a games-research conference such as ACM CHI PLAY. Third, I will release the adaptive music system as a free, open-source Godot add-on on GitHub, with documentation, so that any developer can add it to their own project. Fourth, I will publish the test level as a free playable demo on itch.io, along with a plain-language summary of the findings written for game developers rather than researchers.</p>
+        <p>The project will add new knowledge to the field in three ways. First, it will show whether adaptive music increases tension in a cooperative setting. Either result is useful: if adaptive music works, designers can justify building it; if not, partners may cancel out musical tension, and designers should try other tools, such as separating players. Second, the partner-distance data will connect audio design to teamwork behavior, a link that has received little attention. Third, the study will demonstrate an affordable research method. Pairing a consumer heart-rate monitor with a free questionnaire and in-game telemetry shows that students and small studios can run meaningful player research without expensive equipment.</p>
+        <p>The project will also benefit the UCF community. UCF is home to the Florida Interactive Entertainment Academy (FIEA) and a Games and Interactive Media program, and many computer science students build games in clubs and game jams. These students could use the open-source add-on in their own projects and follow my study procedure as a template for testing how players respond to their games. I will share the tool and a short how-to presentation with student game-development groups on campus. The project shows how computer science research methods can answer design questions, which encourages collaboration between UCF's technical and creative programs.</p>
+        <p>Beyond UCF, the free add-on and plain-language summary will reach independent developers who cannot pay for professional audio tools or player testing. Players also benefit: better-tuned music can make co-op horror games more engaging and give players clearer cues about danger.</p>
+      </section>
+
+      <section id="literature" aria-labelledby="literature-h">
+        <h2 id="literature-h">Literature Review</h2>
+        <ul class="references">
+          <li>Collins, K. (2008). <em>Game sound: An introduction to the history, theory, and practice of video game music and sound design</em>. MIT Press.</li>
+          <li>Kivikangas, J. M., Chanel, G., Cowley, B., Ekman, I., Salminen, M., J&auml;rvel&auml;, S., &amp; Ravaja, N. (2011). A review of the use of psychophysiological methods in game research. <em>Journal of Gaming &amp; Virtual Worlds, 3</em>(3), 181&ndash;199. <a href="https://doi.org/10.1386/jgvw.3.3.181_1">https://doi.org/10.1386/jgvw.3.3.181_1</a></li>
+          <li>Law, E. L.-C., Br&uuml;hlmann, F., &amp; Mekler, E. D. (2018). Systematic review and validation of the Game Experience Questionnaire (GEQ): Implications for citation and reporting practice. In <em>Proceedings of the 2018 Annual Symposium on Computer-Human Interaction in Play</em> (pp. 257&ndash;270). Association for Computing Machinery. <a href="https://doi.org/10.1145/3242671.3242683">https://doi.org/10.1145/3242671.3242683</a></li>
+          <li>Lemmens, J. S., Simon, M., &amp; Sumter, S. R. (2022). Fear and loathing in VR: The emotional and physiological effects of immersive games. <em>Virtual Reality, 26</em>(1), 223&ndash;234. <a href="https://doi.org/10.1007/s10055-021-00555-w">https://doi.org/10.1007/s10055-021-00555-w</a></li>
+          <li>Lin, J.-H. T. (2017). Fear in virtual reality (VR): Fear elements, coping reactions, immediate and next-day fright responses toward a survival horror zombie virtual reality game. <em>Computers in Human Behavior, 72</em>, 350&ndash;361. <a href="https://doi.org/10.1016/j.chb.2017.02.057">https://doi.org/10.1016/j.chb.2017.02.057</a></li>
+          <li>Lynch, T., &amp; Martins, N. (2015). Nothing to fear? An analysis of college students' fear experiences with video games. <em>Journal of Broadcasting &amp; Electronic Media, 59</em>(2), 298&ndash;317. <a href="https://doi.org/10.1080/08838151.2015.1029128">https://doi.org/10.1080/08838151.2015.1029128</a></li>
+          <li>Nacke, L. E., Grimshaw, M. N., &amp; Lindley, C. A. (2010). More than a feeling: Measurement of sonic user experience and psychophysiology in a first-person shooter game. <em>Interacting with Computers, 22</em>(5), 336&ndash;343. <a href="https://doi.org/10.1016/j.intcom.2010.04.005">https://doi.org/10.1016/j.intcom.2010.04.005</a></li>
+          <li>Plut, C., &amp; Pasquier, P. (2020). Generative music in video games: State of the art, challenges, and prospects. <em>Entertainment Computing, 33</em>, Article 100337. <a href="https://doi.org/10.1016/j.entcom.2019.100337">https://doi.org/10.1016/j.entcom.2019.100337</a></li>
+        </ul>
+      </section>
+
+      <section id="preliminary" aria-labelledby="preliminary-h">
+        <h2 id="preliminary-h">Preliminary Work and Experience</h2>
+        <p>I chose this question while composing music for <em>Hotel Pluto</em>, where I could not find evidence of whether adaptive music justifies its extra work in co-op games. My game-development experience prepares me to answer it. I designed, programmed, and created the art and audio for <em>Fools Fate</em>, a two-player online multiplayer card game made in Godot with GDScript, and I formed Fools Fate LLC to manage it. That project taught me Godot's networking tools, which I will use to connect the two players in the test level.</p>
+        <p>I am also co-developing <em>Hotel Pluto</em>, a co-op multiplayer horror game in Godot, for which I build 3D models in Blender and Blockbench, texture them in Aseprite, and produce music and audio in FL Studio. The test level will reuse these assets with my co-developer's permission, and I will compose the stems myself.</p>
+        <p>As a junior computer science student, I have taken Computer Science I, Data Structures, Object-Oriented Programming, Discrete Math, and Physics, and I program in Python, which I will use for data analysis. I have not yet run a human-subjects study, so I will complete the required CITI human-subjects training before submitting my IRB application.</p>
+      </section>
+
+      <section id="irb" aria-labelledby="irb-h">
+        <h2 id="irb-h">IRB Statement</h2>
+        <p>Yes, this project requires IRB approval. It involves human participants who will complete questionnaires and interviews, wear a heart-rate monitor, and have gameplay data recorded. I will submit an application to the UCF IRB in December 2026 and will not recruit or test anyone before approval.</p>
+      </section>
+
+      <section id="budget" aria-labelledby="budget-h">
+        <h2 id="budget-h">Budget</h2>
+        <p>Table 2 lists the estimated costs. Software (Godot, Blender, Python) is free, I already own FL Studio, and testing will use existing lab computers, so the budget covers participant payments, testing equipment, sound effects, and poster printing.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Table 2. Itemized budget</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">Description and Justification</th><th scope="col" class="num">Cost</th></tr></thead>
+            <tbody>
+              <tr><td>Participant compensation</td><td>40 participants &times; $15 gift card for a 45-minute session</td><td class="num">$600.00</td></tr>
+              <tr><td>Heart-rate monitors</td><td>2 chest-strap monitors (e.g., Polar H10) &times; $100, one per player</td><td class="num">$200.00</td></tr>
+              <tr><td>Closed-back headphones</td><td>2 pairs &times; $60, so each player hears only their own game audio</td><td class="num">$120.00</td></tr>
+              <tr><td>Horror sound-effects library</td><td>Licensed footsteps, doors, and creature sounds for the test level</td><td class="num">$50.00</td></tr>
+              <tr><td>Testing supplies</td><td>Replacement monitor straps, electrode gel, and sanitizing wipes</td><td class="num">$30.00</td></tr>
+              <tr><td>Poster printing</td><td>One 36 &times; 48 in. research poster for Student Research Week</td><td class="num">$60.00</td></tr>
+            </tbody>
+            <tfoot><tr><td colspan="2">Total</td><td class="num">$1,060.00</td></tr></tfoot>
+          </table>
+        </div>
+      </section>
+
+      <div class="button-row">
+        <a class="button secondary" href="files/Lacey-Research-Proposal.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg> Download PDF</a>
+        <a class="button secondary" href="#main">Back to top</a>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Cole Lacey &middot; Orlando, FL</p>
+      <ul class="footer-links">
+        <li><a href="mailto:colelacey2004@gmail.com">colelacey2004@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/cole-lacey-3051ba292">LinkedIn</a></li>
+        <li><a href="https://dizdizaster.itch.io">itch.io</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
