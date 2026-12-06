@@ -476,7 +476,7 @@ tfoot td { font-weight: 700; border-top: 2px solid var(--ink); }
 }
 
 .doc-sheet {
-  max-width: 52rem;
+  max-width: none;              /* full content column: equal margins left and right */
   margin: 0 0 2.5rem;
 }
 
