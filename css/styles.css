@@ -196,6 +196,9 @@ main {
 
 .reading { max-width: var(--measure); }
 .panel.reading { margin-left: 0; margin-right: auto; }
+/* Proposal page: panel spans the full content column, so the margin on the
+   right matches the margin on the left */
+.panel.full-width { max-width: none; }
 
 .panel > :first-child { margin-top: 0; }
 .panel > :last-child { margin-bottom: 0; }
