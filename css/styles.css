@@ -134,14 +134,20 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 3rem 1.25rem 2.5rem;
 }
 
-/* Racetrack line art: same size and spot on every page, fixed while scrolling.
-   It sits behind all content, so panels slide over it. */
+/* Racetrack line art: a fixed background piece, identical on every page.
+   Rule of thirds: the track's center sits on the upper-right intersection
+   of the thirds grid (2/3 across, 1/3 down). It is sized to span two-thirds
+   of the screen: the right two-thirds of the width, or the top two-thirds
+   of the height on wide screens, whichever fits first. */
 .track-art {
   position: fixed;
-  top: 6.5rem;
-  right: 1rem;
-  width: 19rem;
+  left: 66.667vw;
+  top: 33.333vh;
+  width: min(66.667vw, 100vh);   /* drawing is 3:2, so height = min(44.4vw, 66.7vh) */
   height: auto;
+  transform: translate(-50%, -50%);
+  opacity: 0.75;
+  overflow: visible;             /* lets the thin diagonal lines run off the screen edge */
   z-index: 0;
   pointer-events: none;
 }
