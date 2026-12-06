@@ -134,16 +134,18 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 3rem 1.25rem 2.5rem;
 }
 
-.hero-art {
-  position: absolute;
-  right: 0;
-  top: 8%;
-  height: 84%;
-  width: auto;
-  max-width: 55vw;
-  opacity: 0.9;
+/* Racetrack line art: same size and spot on every page, fixed while scrolling.
+   It sits behind all content, so panels slide over it. */
+.track-art {
+  position: fixed;
+  top: 6.5rem;
+  right: 1rem;
+  width: 19rem;
+  height: auto;
+  z-index: 0;
   pointer-events: none;
 }
+.site-header, .page-hero, main, .site-footer { position: relative; z-index: 1; }
 
 .eyebrow {
   margin: 0 0 0.25rem;
@@ -556,7 +558,7 @@ tfoot td { font-weight: 700; border-top: 2px solid var(--ink); }
 @media (max-width: 40rem) {
   body { font-size: 1.0625rem; }
   .hero-inner { padding-top: 2rem; }
-  .hero-art { opacity: 0.3; max-width: none; right: -35%; }
+  .track-art { display: none; } /* content spans the full width on phones, so the art would only peek out in fragments */
   .site-nav a { padding: 0.3rem 0.6rem; font-size: 1rem; }
   .avatar { width: 7.5rem; height: 7.5rem; font-size: 2.4rem; }
 }
@@ -566,7 +568,7 @@ tfoot td { font-weight: 700; border-top: 2px solid var(--ink); }
 @media print {
   @page { margin: 0.6in; }
   body { background: #fff; font-size: 11pt; line-height: 1.4; }
-  .site-header, .site-footer, .page-hero, .context, .subnav, .no-print, .skip-link { display: none !important; }
+  .site-header, .site-footer, .page-hero, .context, .subnav, .no-print, .skip-link, .track-art { display: none !important; }
   main { padding: 0; max-width: none; }
   .panel { box-shadow: none; padding: 0; margin: 0; }
   .sheet-label { display: none; }
