@@ -4,7 +4,7 @@ Plain HTML and CSS, with no frameworks and no build step. Every page shares `css
 
 ```
 index.html          Home / About Me
-instructions.html   Project 1: Instructions (buttermilk fried chicken)
+instructions.html   Project 1: Fried Chicken Recipe (linked from Projects, not the top menu)
 proposal.html       Project 4: Research proposal (Fear on Cue)
 projects.html       Fools Fate + Hotel Pluto
 private/resume.html Resume + cover letter + video. UNENCRYPTED, git-ignored

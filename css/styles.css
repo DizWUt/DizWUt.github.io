@@ -581,3 +581,18 @@ tfoot td { font-weight: 700; border-top: 2px solid var(--ink); }
   body[data-print="resume"] #letter-sheet,
   body[data-print="letter"] #resume-sheet { display: none !important; }
 }
+
+/* Back link above pages that live under another section */
+.breadcrumb { margin: 0 0 1rem; font-family: var(--font-head); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.breadcrumb a { color: var(--ink); }
+
+.first-heading { margin-top: 0; }
+
+/* Short cooking tip inside a step */
+.tip {
+  background: var(--teal-light);
+  border-left: 4px solid var(--ink);
+  padding: 0.75rem 1rem;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 1rem;
+}
